@@ -1,0 +1,107 @@
+/* =========================
+Banner Generator
+========================= */
+
+#bannerPreview{
+
+```
+height:250px;
+
+width:100%;
+
+border-radius:20px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+background:linear-gradient(
+    135deg,
+    #0f2027,
+    #203a43,
+    #2c5364
+);
+
+color:white;
+
+margin-top:20px;
+
+overflow:hidden;
+```
+
+}
+
+#bannerPreview h1{
+
+```
+font-size:3rem;
+
+margin-bottom:10px;
+```
+
+}
+
+#bannerPreview p{
+
+```
+color:white;
+```
+
+}
+
+/* Themes */
+
+.developer-theme{
+
+```
+background:linear-gradient(
+    135deg,
+    #141e30,
+    #243b55
+);
+```
+
+}
+
+.research-theme{
+
+```
+background:linear-gradient(
+    135deg,
+    #134e5e,
+    #71b280
+);
+```
+
+}
+
+.bio-theme{
+
+```
+background:linear-gradient(
+    135deg,
+    #0f0c29,
+    #302b63,
+    #24243e
+);
+```
+
+}
+
+.ai-theme{
+
+```
+background:linear-gradient(
+    135deg,
+    #000428,
+    #004e92
+);
+```
+
+}

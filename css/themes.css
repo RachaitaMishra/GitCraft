@@ -1,0 +1,124 @@
+/* =========================
+GitCraft Themes
+========================= */
+
+/* Developer */
+
+.theme-developer{
+
+```
+--primary:#58a6ff;
+
+--secondary:#1f6feb;
+
+--bg:#0d1117;
+```
+
+}
+
+/* Student */
+
+.theme-student{
+
+```
+--primary:#ffb703;
+
+--secondary:#fb8500;
+
+--bg:#1d1d1d;
+```
+
+}
+
+/* Researcher */
+
+.theme-researcher{
+
+```
+--primary:#2a9d8f;
+
+--secondary:#264653;
+
+--bg:#0b132b;
+```
+
+}
+
+/* Bioinformatician */
+
+.theme-bio{
+
+```
+--primary:#00b4d8;
+
+--secondary:#0077b6;
+
+--bg:#03045e;
+```
+
+}
+
+/* AI Engineer */
+
+.theme-ai{
+
+```
+--primary:#7b2cbf;
+
+--secondary:#5a189a;
+
+--bg:#10002b;
+```
+
+}
+
+/* Hero Section */
+
+.hero{
+
+```
+text-align:center;
+
+padding:100px 20px;
+```
+
+}
+
+.hero h2{
+
+```
+font-size:3rem;
+
+margin-bottom:20px;
+```
+
+}
+
+.hero p{
+
+```
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:30px;
+```
+
+}
+
+/* Features */
+
+.features{
+
+```
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+padding:40px;
+```
+
+}
